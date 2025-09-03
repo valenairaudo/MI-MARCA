@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Mi Tienda</title>
+  <link rel="stylesheet" href="assent/style.css">
+  <script src="java.js"></script>
+</head>
+<body>
+  <header>
+    <input type="text" placeholder="Buscar...">
+    <button onclick="location.href='ubicacion.html'">Ubicación</button>
+    <button onclick="location.href='carrito.html'">Carrito</button>
+  </header>
+
+  <section class="logo">
+    <img src="bella anima logop.jpeg" alt="Logo de la empresa" >
+  </section>
+
+  <section class="destacados">
+    <h2>Lo más destacado</h2>
+    <div class="producto1">
+      <img src="VESTIDO.jpeg" alt="Prenda 1"  class="destaca">
+      <button onclick="agregarAlCarrito('Prenda 1')">Agregar al carrito</button>
+    </div>
+    <div class="producto2">
+      <img src="SHEIN.jpeg" alt="Prenda 2" class="destaca">
+      <button onclick="agregarAlCarrito('Prenda 2')">Agregar al carrito</button>
+    </div>
+    <div class="producto3">
+      <img src="REMERA LARGA.jpeg" alt="Prenda 3" class="destaca">
+      <button onclick="agregarAlCarrito('Prenda 3')">Agregar al carrito</button>
+    </div>
+    <div class="producto4">
+      <img src="POLLERA.jpeg" alt="Prenda 4" class="destaca">
+      <button onclick="agregarAlCarrito('Prenda 4')">Agregar al carrito</button>
+    </div>
+    <div class="producto5">
+      <img src="CAMPERA DE CUERO.jpeg" alt="Prenda 5" class="destaca">
+      <button onclick="agregarAlCarrito('Prenda 5')">Agregar al carrito</button>
+    </div>
+  </section>
+</body>
+</html>

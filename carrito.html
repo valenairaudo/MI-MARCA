@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Carrito</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="java.js" defer></script>
+</head>
+<body>
+  <header>
+    <input type="text" placeholder="Buscar...">
+    <button onclick="location.href='ubicacion.html'">Ubicación</button>
+    <button onclick="location.href='index.html'">Inicio</button>
+    <button onclick="location.href='carrito.html'">Carrito</button>
+  </header>
+
+  <section class="logo">
+    <img src="bella anima logop.jpeg" alt="Logo de la empresa">
+  </section>
+
+  <section class="formulario">
+    <h2>Finalizar compra</h2>
+    <form id="formFinalizar">
+      <input type="email" placeholder="Correo electrónico" required><br>
+      <input type="tel" placeholder="Número de teléfono" required><br>
+      <input type="text" placeholder="Dirección" required><br>
+      <input type="text" placeholder="Provincia" required><br>
+      <input type="text" placeholder="Ciudad" required><br>
+      <input type="text" placeholder="Departamento" required><br>
+      <input type="text" placeholder="Código postal" required><br>
+      <input type="text" placeholder="Tarjeta" required><br>
+      <button type="submit">Finalizar</button>
+    </form>
+    <div id="resultado"></div>
+  </section>
+</body>
+</html>

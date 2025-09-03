@@ -1,0 +1,65 @@
+body {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+}
+
+header {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.logo img {
+  width: 600px;
+  height: 400px;
+  display: block;
+  margin-left: 300px;
+}
+
+.destacados {
+  text-align: center;
+}
+
+.producto {
+  margin: 10px 0;
+}
+
+.producto img {
+  width: 200px;
+  display: block;
+  margin: 0 auto;
+}
+
+.formulario input {
+  display: block;
+  margin: 10px auto;
+  width: 300px;
+  padding: 8px;
+}
+
+.formulario button {
+  display: block;
+  margin: 20px auto;
+  padding: 10px 20px;
+}
+
+.producto1{
+    height: 300px;
+    width: 200px;
+}
+.producto2{
+    height: 300px;
+    width: 200px;
+}
+.producto3{
+    height: 300px;
+    width: 200px;
+}
+.producto4{
+    height: 300px;
+    width: 200px;
+}
+.producto5{
+    height: 300px;
+    width: 200px;
+}
