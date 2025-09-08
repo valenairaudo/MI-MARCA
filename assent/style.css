@@ -18,6 +18,7 @@ header {
 
 .destacados {
   text-align: center;
+  display: flex;
 }
 
 .producto {
@@ -42,24 +43,11 @@ header {
   margin: 20px auto;
   padding: 10px 20px;
 }
+.productos{
+  display: flex;
+}
 
-.producto1{
-    height: 300px;
-    width: 200px;
-}
-.producto2{
-    height: 300px;
-    width: 200px;
-}
-.producto3{
-    height: 300px;
-    width: 200px;
-}
-.producto4{
-    height: 300px;
-    width: 200px;
-}
-.producto5{
-    height: 300px;
-    width: 200px;
+.destaca{
+  width: 200px;
+  height: 200px;
 }
